@@ -32,7 +32,7 @@ Services hold the actual settings that are set for a given service.
 
 field | example | description
 -|-|-
-settings | {} | a json blob of all settings this service has set.
+settings | {"some_key": "some_value"} | a json blob of all settings this service has set.
 webhook | http://localhost:8000/refresh_settings | A simple endpoint to nuke the settings cache.
 blueprint_id | 1 | This is the foreign key to the Blueprint instance this service uses. Services would use this blueprint to validate its own settings.
 
